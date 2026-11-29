@@ -1,2 +1,3 @@
 # OOP-Library-Management-System
 A Java-based Library Lending System using Object-Oriented Programming concept.
+A Java-based Library Lending System designed to manage library operations, including adding and managing books, magazines, and DVDs, registering members, borrowing and returning items, and tracking item availability. The project demonstrates Object-Oriented Programming (OOP) concepts such as Abstraction, Inheritance, Polymorphism, and Encapsulation, along with Collections (HashMap, HashSet, and ArrayList), Exception Handling, and user interaction through a console-based menu. It also includes borrowing limits, automatic item ID generation, loan periods for different item types, and library reports.
